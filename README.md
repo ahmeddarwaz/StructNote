@@ -79,8 +79,8 @@ struct-note/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ahmeddarwaz/struct-note.git
-cd struct-note
+git clone https://github.com/ahmeddarwaz/StructNote.git
+cd StructNote
 ```
 
 ### 2. Install dependencies
